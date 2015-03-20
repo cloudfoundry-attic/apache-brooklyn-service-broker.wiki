@@ -30,21 +30,6 @@ $ mvn clean install -DskipTests
 
 __Now you should be able to build SB.__
 
-## MongoDB
-
-```
-$ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
-$ echo "deb http://repo.mongodb.org/apt/ubuntu "$(lsb_release -sc)"/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
-$ sudo apt-get update
-$ sudo apt-get install -y mongodb-org
-
-$ tail /var/log/mongodb
-...
-[initandlisten] waiting for connections on port 27017
-```
-
-It takes around 1m for MongoDB to start for the first time. Last line in the log shows you have MongoDB up and accepting connections.
-
 ## Start Brooklyn
 
 ```
