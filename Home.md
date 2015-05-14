@@ -1,3 +1,1 @@
-Welcome to the brooklyn-service-broker wiki!
-
-You can find more detailed installation instructions and other useful information on these pages.
+This wiki isn't really used much; most docs are in the product.
